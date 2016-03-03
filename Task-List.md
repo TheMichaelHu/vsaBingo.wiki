@@ -1,0 +1,10 @@
+# The vsaBingo running to-do list:
+## For the near future
+* Make a Dev branch
+* Move room code generation logic from controller to model
+
+## Nice to have
+* Come up with better name than vsaBingo
+* Style views
+* Move join page to a modal
+* Funny error pages/easter eggs
