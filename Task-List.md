@@ -5,6 +5,6 @@
 
 ## Nice to have
 * Come up with better name than vsaBingo
-* Style views
+* Style views, add a common layout
 * Move join page to a modal
 * Funny error pages/easter eggs
