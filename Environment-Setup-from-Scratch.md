@@ -7,9 +7,9 @@
 ## Clone repo, database setup, install dependancies
 * Clone the repo `git clone git@github.com:TheMichaelHu/vsaBingo.git`, if you followed the instructions from above, SSH should already be set up
 * create a `vsa_bingo_development` database
-..1. `sudo -u postgres psql`
-..2. `postgres=# CREATE DATABASE vsa_bingo_development;`
-..3. `postgres=# \q`
+  1. `sudo -u postgres psql`
+  2. `postgres=# CREATE DATABASE vsa_bingo_development;`
+  3. `postgres=# \q`
 * Install gems `bundle install`
 * Run migrations `rake db:migrate`
 
