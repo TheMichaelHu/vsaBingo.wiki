@@ -23,4 +23,4 @@
 ## You are ready, young padawan
 * Start the rails server `rails s`
 * Go to `localhost:3000`
-* If you push to `master`, changes are automatically deployed in the [salty thicket](salty-thicket-55431.herokuapp.com)
+* If you push to `master`, changes are automatically deployed to the [salty thicket](salty-thicket-55431.herokuapp.com)
