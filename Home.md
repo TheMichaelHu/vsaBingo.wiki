@@ -2,8 +2,12 @@
 ## THEMICHAELHU
 * Make a Dev branch
 * Move room code generation logic from controller to model
+* Keep list of previously called numbers on server
+* Check the number message from client for a `player_id` and that the number hasn't already been called
+* Make game_over message look like update message, but with `["turn"]` set to `null` and with a victor
+* If a player leaves, recalculate turns after dropping that player's info
 
-## Nice to have
+### Nice to have
 * Come up with better name than vsaBingo
 * Style views, add a common layout
 * Move join page to a modal
@@ -17,10 +21,11 @@
 * look at bingo card generator 
 * dont blatantly copy
 * color changing thingss --hover and click color -- messssage servvvvvvvvvvvvvvvvvvvvvers
+* If a player joins after the game starts, they should see an update message without their `player_id`, the client should tell them that they are late and should feel terrible
 
 # General Bingo Game Flow
 * show "waiting for other players..." until you get update with board info
 * parse board from `["players"][player_id]["board"]` in update message and render it (it will be a 2d array)(need to add number called so we can show that also, keep an array of previous numbers called on the frontend (or keep the list in the server so we can also check if a number's already been called))
-* check if `player_id == ["turn"]` in update message, if so, highlight the first bingo square they click and send that to the server (and somehow stop subsequent clicks from registering by maybe setting a variable to `["turn"]` and nulling it out after a click)(or maybe add `player_id` to the number message and check on the server and add players to the game_over message)
+* check if `player_id == ["turn"]` in update message, if so, highlight the first bingo square they click and send that to the server (and somehow stop subsequent clicks from registering by maybe setting a variable to `["turn"]` and nulling it out after a click)(or maybe add `player_id` to the number message and check on the server and add players to the game_over message) If the timer runs out, client code should randomly choose a number.
 * repeat previous two steps until a game_over message is received. Display a winner: `["message"]` in a modal that pops up and let the victor type a victory message
 * display the victory_msg message when it's received and maybe have a "back to lobby" button
