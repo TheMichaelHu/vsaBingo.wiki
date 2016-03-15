@@ -6,6 +6,7 @@
 * Check the number message from client for a `player_id` and that the number hasn't already been called
 * Make game_over message look like update message, but with `["turn"]` set to `null` and with a victor
 * If a player leaves, recalculate turns after dropping that player's info
+* If a player tries to join after the game starts, they should not get the start message from the server, instead, they should get some sort of error message
 
 ### Nice to have
 * Come up with better name than vsaBingo
@@ -21,7 +22,6 @@
 * look at bingo card generator 
 * dont blatantly copy
 * color changing thingss --hover and click color -- messssage servvvvvvvvvvvvvvvvvvvvvers
-* If a player joins after the game starts, they should see an update message without their `player_id`, the client should tell them that they are late and should feel terrible
 * Once rendering the board from server messages is done, set bingo page to say "Waiting for other players..." before the first update message is received
 
 # General Bingo Game Flow
