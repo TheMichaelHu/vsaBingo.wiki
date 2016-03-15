@@ -1,8 +1,7 @@
 # Task List
-## For the near future
+## THEMICHAELHU
 * Make a Dev branch
 * Move room code generation logic from controller to model
-* Store user id and store id in a session or :cookie: or something
 
 ## Nice to have
 * Come up with better name than vsaBingo
@@ -10,8 +9,7 @@
 * Move join page to a modal
 * Funny error pages/easter eggs
 
-
-##MIRDATHEBIRDA
+## MIRDATHEBIRDA
 * look at pages mike sent
 * draw squares using html
 * table - rows and squares
@@ -19,3 +17,10 @@
 * look at bingo card generator 
 * dont blatantly copy
 * color changing thingss --hover and click color -- messssage servvvvvvvvvvvvvvvvvvvvvers
+
+# General Bingo Game Flow
+* show "waiting for other players..." until you get update with board info
+* parse board from `["players"][player_id]["board"]` in update message and render it (it will be a 2d array)(need to add number called so we can show that also, keep an array of previous numbers called on the frontend (or keep the list in the server so we can also check if a number's already been called))
+* check if `player_id == ["turn"]` in update message, if so, highlight the first bingo square they click and send that to the server (and somehow stop subsequent clicks from registering by maybe setting a variable to `["turn"]` and nulling it out after a click)(or maybe add `player_id` to the number message and check on the server and add players to the game_over message)
+* repeat previous two steps until a game_over message is received. Display a winner: `["message"]` in a modal that pops up and let the victor type a victory message
+* display the victory_msg message when it's received and maybe have a "back to lobby" button
