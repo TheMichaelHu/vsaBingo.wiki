@@ -22,6 +22,7 @@
 * dont blatantly copy
 * color changing thingss --hover and click color -- messssage servvvvvvvvvvvvvvvvvvvvvers
 * If a player joins after the game starts, they should see an update message without their `player_id`, the client should tell them that they are late and should feel terrible
+* Once rendering the board from server messages is done, set bingo page to say "Waiting for other players..." before the first update message is received
 
 # General Bingo Game Flow
 * show "waiting for other players..." until you get update with board info
