@@ -2,13 +2,6 @@
 ## THEMICHAELHU
 * Make a Dev branch
 * Move room code generation logic from controller to model
-* Keep list of previously called numbers on server
-* Check the number message from client for a `player_id` and that the number hasn't already been called
-* Make game_over message look like update message, but with `["turn"]` set to `null` and with a victor
-* If a player leaves, recalculate turns after dropping that player's info
-* If a player tries to join after the game starts, they should not get the start message from the server, instead, they should get some sort of error message
-* After the game ends, clear the `room_id` of any player associated to the room and delete the room.
-* Clear out players that haven't been updated in a day. If a session has a player, skip the name entry or prepopulate the form field and update the user.
 
 ### Nice to have
 * Come up with better name than vsaBingo
