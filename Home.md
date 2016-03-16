@@ -23,7 +23,7 @@
 * draw the board based off message -- get message in js and pass to ruby and use ruby to draw bingo squares 
 there's an or......... give ids to all the bingo squares ....... then use js to set the text of each bingo square that way =-= use jquery to find the elemnt by its id and set a number to it
 
-#mirdathebirdafinsihedohhappydays ;w;
+###mirdathebirdafinsihedohhappydays ;w;
 * draw squares using html
 * table - rows and squares
 * look at examples
