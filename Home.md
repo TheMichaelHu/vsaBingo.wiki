@@ -14,7 +14,7 @@
 * look at bingo card generator 
 * Once rendering the board from server messages is done, set bingo page to say "Waiting for other players..." before the first update message is received
 * draw the board based off message -- get message in js and pass to ruby and use ruby to draw bingo squares 
-there's an or......... give ids to all the bingo squares ....... then use js to set the text of each bingo square that way =-= use jquery to find the elemnt by its id and set a number to it
+there's an or......... give ids to all the bingo squares ....... then use js to set the text of each bingo square that way =-= use jquery to find the elemnt by its id and set a number to it........ lets just say: :+1:
 * draw squares using html :+1:
 * table - rows and squares :+1:
 * look at examples :+1:
