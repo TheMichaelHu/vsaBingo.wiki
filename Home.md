@@ -1,11 +1,15 @@
 # Task List
 ## THEMICHAELHU
-* Make a Dev branch :+1:
+* Timer will stop and reset when player sends number and start when it is the player's turn. Upon reaching 0, stop and reset and send a random number
+* Include last 5 number sent in message from server, send that to client to display
+* Show bingos with raphael.js, have list of bingos for each board (row 4, diag 2, etc)
 * Move room code generation logic from controller to model
+* Change room name from show page
+* Instructions modal in lobby
+* __Make it pretteh__
 
 ### Nice to have
 * Come up with better name than vsaBingo
-* Style views, add a common layout
 * Move join page to a modal
 * Funny error pages/easter eggs
 
