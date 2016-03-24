@@ -1,5 +1,7 @@
 # Task List
 ## THEMICHAELHU
+* add Haymaker font for the prettiness
+* Move js to the coffee files http://theflyingdeveloper.com/controller-specific-assets-with-rails-4/
 * Show bingos with raphael.js, have list of bingos for each board (row 4, diag 2, etc)
 * Change room name from show page
 * Instructions modal in lobby
