@@ -1,5 +1,7 @@
 # Task List
 ## THEMICHAELHU
+* Make message bigger
+* hover color on mobile should be red
 * Add names to show page
 * fix restart bug
 * show name of winner
