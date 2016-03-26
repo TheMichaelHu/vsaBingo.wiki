@@ -1,13 +1,6 @@
 # Task List
 ## THEMICHAELHU
-* Make message bigger
-* hover color on mobile should be red
 * Add names to show page
-* fix restart bug
-* show name of winner
-* resend join if no update
-* Investigate connection timeout (pong messages) https://github.com/websocket-rails/websocket-rails/blob/master/lib/assets/javascripts/websocket_rails/websocket_rails.js.coffee#L139-L141
-* add Haymaker font for the prettiness
 * Move js to the coffee files http://theflyingdeveloper.com/controller-specific-assets-with-rails-4/ , make dispatcher `window.dispatcher`
 * Show bingos with raphael.js, have list of bingos for each board (row 4, diag 2, etc)
 * Change room name from show page
